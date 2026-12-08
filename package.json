@@ -23,12 +23,24 @@
   ],
   "keywords": [
     "dsh",
+    "deepseek-harness",
     "dsh-plugin",
     "llm",
     "websocket",
     "responses"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Blithetem/dsh-llm-ws.git"
+  },
+  "homepage": "https://github.com/Blithetem/dsh-llm-ws#readme",
+  "bugs": {
+    "url": "https://github.com/Blithetem/dsh-llm-ws/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
