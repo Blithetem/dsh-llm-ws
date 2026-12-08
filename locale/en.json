@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "WebSocket model route",
+    "description": "Adds a model route that streams responses over the Responses WebSocket protocol instead of HTTP SSE. Reuses the Codex credential already on this machine, so there is nothing to fill in.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,17 @@
+# dsh-llm-ws bundle layer.
+#
+# One Host row: the adapter that registers a model route speaking the
+# Responses WebSocket protocol. `provider` is the route id the model selector
+# and `agent-default-model` use; the rest is overridable in the profile layer.
+- insert:
+    - id: llm-ws
+      name: dsh-llm-ws
+      config:
+        provider: ws-model
+        displayName: WebSocket 模型
+        baseURL: https://your-gateway.example/v1
+        # Credential resolution order: apiKey, then apiKeyEnv (default
+        # LINGO_API_KEY, also OPENAI_API_KEY), then the Authorization header of
+        # an existing Codex config on this machine.
+        # Leave `models` empty to advertise whatever the gateway serves.
+        models: []

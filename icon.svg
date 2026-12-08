@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="WebSocket model route">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="#0f172a"/>
+  <path d="M8 12.5h11.5" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M16 8.5l4 4-4 4" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 19.5H12.5" stroke="#a78bfa" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M16 15.5l-4 4 4 4" fill="none" stroke="#a78bfa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="8" cy="12.5" r="1.9" fill="#38bdf8"/>
+  <circle cx="24" cy="19.5" r="1.9" fill="#a78bfa"/>
+</svg>

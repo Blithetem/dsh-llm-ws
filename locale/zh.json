@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "WebSocket 模型路由",
+    "description": "新增一条走 Responses WebSocket 协议的模型路由，替代默认的 HTTP SSE。自动复用本机已有的 Codex 网关凭据，无需填写任何字段。",
+    "detail": "docs/DETAIL.md"
+  }
+}
